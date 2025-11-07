@@ -26,7 +26,7 @@ async function sendEmail(subject, text) {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        from: 'onboarding@resend.dev',
+        from: 'Unilag Watcher <onboarding@resend.dev>',
         to: process.env.EMAIL_TO,
         subject,
         text,
