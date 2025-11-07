@@ -2,8 +2,6 @@ require('dotenv').config();
 const puppeteer = require('puppeteer');
 const fs = require('fs-extra');
 const path = require('path');
-const fetch = require('node-fetch'); // used for Resend API
-
 const STATE_FILE = path.join(__dirname, 'last_state.json');
 
 // ======= EDIT THESE SELECTORS (from DevTools) =======
@@ -28,7 +26,7 @@ async function sendEmail(subject, text) {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        from: process.env.EMAIL_FROM, // e.g. Unilag Watcher <onboarding@resend.dev>
+        from: 'onboarding@resend.dev',
         to: process.env.EMAIL_TO,
         subject,
         text,
