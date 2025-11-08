@@ -1,4 +1,4 @@
-7# 🧠 Unilag Accommodation Balloting Bot  
+# 🧠 Unilag Accommodation Balloting Bot  
 
 > ⚡ Automating Unilag hostel balloting checks — so you don’t have to.  
 
