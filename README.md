@@ -43,7 +43,8 @@ Deployed on **Railway**, it runs automatically every 30 minutes between **9 PM �
   
 ```bash
 git clone https://github.com/yourusername/unilag-accommodation-bot.git
-cd unilag-accommodation-bot```
+cd unilag-accommodation-bot
+```
 
 ### 2️⃣ Install Dependencies
 
