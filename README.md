@@ -39,16 +39,17 @@ Deployed on **Railway**, it runs automatically every 30 minutes between **9 PM �
 
 ## ⚙️ Setup  
 
-### 1️⃣ Clone the Repository  
+### 1️⃣ Clone the Repository
+  
 ```bash
 git clone https://github.com/yourusername/unilag-accommodation-bot.git
 cd unilag-accommodation-bot
 
-2️⃣ Install Dependencies
+###2️⃣ Install Dependencies
 
 npm install
 
-3️⃣ Configure Environment Variables
+###3️⃣ Configure Environment Variables
 
 Create a .env file and fill in your details:
 
@@ -61,14 +62,14 @@ EMAIL_FROM=Your Name <verified@yourdomain.com>
 EMAIL_TO=recipient@example.com
 HEADLESS=true
 
-4️⃣ Run Locally
+###4️⃣ Run Locally
 
 node accommodation.js
 
 
 ---
 
-☁️ Deploy on Railway
+###☁️ Deploy on Railway
 
 1. Push this repo to GitHub.
 
@@ -83,7 +84,7 @@ node accommodation.js
 
 
 
-Setting	Value
+###Setting	Value
 
 Schedule	*/30 21-23,0-8 * * *
 Command	node accommodation.js
@@ -95,18 +96,16 @@ Name	accommodation-night-job
 
 ---
 
-📫 Email Alerts
+###📫 Email Alerts
 
 Uses Resend for transactional emails.
 
 > ⚠️ You must verify your sending domain (e.g. @yourdomain.com) in Resend to send messages successfully.
 
 
-
-
 ---
 
-📂 Project Structure
+###📂 Project Structure
 
 ├── accommodation.js       # Main bot logic
 ├── last_state.json        # Tracks last known ballot state
@@ -117,7 +116,7 @@ Uses Resend for transactional emails.
 
 ---
 
-💻 Example Log
+###💻 Example Log
 
 === Starting Unilag Accommodation Watcher ===
 [21:00:15] Navigating to login page...
@@ -131,21 +130,7 @@ Found 3 cards (previously 1).
 
 ---
 
-🧩 Future Plans
-
-🌐 Web dashboard for logs & last check time
-
-💬 Telegram bot notifications
-
-👥 Multi-user ballot monitoring
-
-🔁 Proxy rotation for reliability
-
-
-
----
-
-👨‍💻 Author
+###👨‍💻 Author
 
 Oyewole Agboola (Delmar)
 🎓 University of Lagos
@@ -156,7 +141,4 @@ Oyewole Agboola (Delmar)
 
 ⭐ If you like this project, give it a star!
 
----
-
-Would you like me to tweak it for **GitHub SEO** — like adding keywords so it ranks better when people search for “Node.js automation,” “Puppeteer cron bot,” or “student portal checker”?
 
