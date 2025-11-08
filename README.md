@@ -49,7 +49,8 @@ cd unilag-accommodation-bot
 ### 2️⃣ Install Dependencies
 
 ``` bash
-npm install```
+npm install
+```
 
 ### 3️⃣ Configure Environment Variables
 
@@ -63,12 +64,14 @@ PASSWORD=your_password
 RESEND_API_KEY=your_resend_api_key
 EMAIL_FROM=Your Name <verified@yourdomain.com>
 EMAIL_TO=recipient@example.com
-HEADLESS=true```
+HEADLESS=true
+```
 
 4️⃣ Run Locally
 
 ```bash
-node accommodation.js```
+node accommodation.js
+```
 
 ---
 
