@@ -45,11 +45,11 @@ Deployed on **Railway**, it runs automatically every 30 minutes between **9 PM �
 git clone https://github.com/yourusername/unilag-accommodation-bot.git
 cd unilag-accommodation-bot
 
-### 2️⃣ Install Dependencies
+2️⃣ Install Dependencies
 
 npm install
 
-### 3️⃣ Configure Environment Variables
+3️⃣ Configure Environment Variables
 
 Create a .env file and fill in your details:
 
@@ -62,17 +62,9 @@ EMAIL_FROM=Your Name <verified@yourdomain.com>
 EMAIL_TO=recipient@example.com
 HEADLESS=true
 
-### 4️⃣ Run Locally
+4️⃣ Run Locally
 
 node accommodation.js
-
-
-👨‍💻 Author
-
-Oyewole Agboola (Delmar)
-🎓 University of Lagos
-💼 GitHub • LinkedIn
-
 
 ---
 
