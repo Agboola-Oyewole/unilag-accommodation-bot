@@ -43,16 +43,18 @@ Deployed on **Railway**, it runs automatically every 30 minutes between **9 PM �
   
 ```bash
 git clone https://github.com/yourusername/unilag-accommodation-bot.git
-cd unilag-accommodation-bot
+cd unilag-accommodation-bot```
 
-2️⃣ Install Dependencies
+### 2️⃣ Install Dependencies
 
-npm install
+``` bash
+npm install```
 
-3️⃣ Configure Environment Variables
+### 3️⃣ Configure Environment Variables
 
 Create a .env file and fill in your details:
 
+```bash
 PORTAL_LOGIN_URL=https://portal.unilag.edu.ng/login
 ACCOMMODATION_URL=https://portal.unilag.edu.ng/accommodation
 MATRIC=your_matric_number
@@ -60,11 +62,12 @@ PASSWORD=your_password
 RESEND_API_KEY=your_resend_api_key
 EMAIL_FROM=Your Name <verified@yourdomain.com>
 EMAIL_TO=recipient@example.com
-HEADLESS=true
+HEADLESS=true```
 
 4️⃣ Run Locally
 
-node accommodation.js
+```bash
+node accommodation.js```
 
 ---
 
