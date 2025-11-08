@@ -1,4 +1,4 @@
-# 🧠 Unilag Accommodation Balloting Bot  
+7# 🧠 Unilag Accommodation Balloting Bot  
 
 > ⚡ Automating Unilag hostel balloting checks — so you don’t have to.  
 
@@ -45,11 +45,11 @@ Deployed on **Railway**, it runs automatically every 30 minutes between **9 PM �
 git clone https://github.com/yourusername/unilag-accommodation-bot.git
 cd unilag-accommodation-bot
 
-###2️⃣ Install Dependencies
+### 2️⃣ Install Dependencies
 
 npm install
 
-###3️⃣ Configure Environment Variables
+### 3️⃣ Configure Environment Variables
 
 Create a .env file and fill in your details:
 
@@ -62,75 +62,12 @@ EMAIL_FROM=Your Name <verified@yourdomain.com>
 EMAIL_TO=recipient@example.com
 HEADLESS=true
 
-###4️⃣ Run Locally
+### 4️⃣ Run Locally
 
 node accommodation.js
 
 
----
-
-###☁️ Deploy on Railway
-
-1. Push this repo to GitHub.
-
-
-2. Create a new Railway project and connect your repo.
-
-
-3. Add all .env values under Variables.
-
-
-4. Add a Cron Job:
-
-
-
-###Setting	Value
-
-Schedule	*/30 21-23,0-8 * * *
-Command	node accommodation.js
-Name	accommodation-night-job
-
-
-🕒 Runs every 30 minutes between 9 PM and 9 AM daily.
-
-
----
-
-###📫 Email Alerts
-
-Uses Resend for transactional emails.
-
-> ⚠️ You must verify your sending domain (e.g. @yourdomain.com) in Resend to send messages successfully.
-
-
----
-
-###📂 Project Structure
-
-├── accommodation.js       # Main bot logic
-├── last_state.json        # Tracks last known ballot state
-├── .env                   # Environment variables
-├── package.json
-└── README.md
-
-
----
-
-###💻 Example Log
-
-=== Starting Unilag Accommodation Watcher ===
-[21:00:15] Navigating to login page...
-[21:00:22] Counting accommodation cards...
-Found 3 cards (previously 1).
-🚨 Balloting change detected! Sending ENABLED email...
-📨 Email sent successfully via Resend.
-💾 State saved.
-🧹 Browser closed. Check complete.
-
-
----
-
-###👨‍💻 Author
+👨‍💻 Author
 
 Oyewole Agboola (Delmar)
 🎓 University of Lagos
